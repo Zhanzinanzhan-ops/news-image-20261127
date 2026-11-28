@@ -1,0 +1,314 @@
+{
+ "briefs": [
+  [
+   "UN",
+   "identifies 16 hunger hotspots worldwide",
+   "UN"
+  ],
+  [
+   "Venezuela",
+   "to repeal law barring opposition politicians",
+   "Caracas"
+  ],
+  [
+   "Mexico",
+   "files complaint over DEA tip line",
+   "Mexico City"
+  ],
+  [
+   "Kenya",
+   "cult leader convicted over 123 more deaths",
+   "Malindi"
+  ],
+  [
+   "Gaza City",
+   "Israeli drone strike kills three Palestinians",
+   "Gaza"
+  ],
+  [
+   "Baghdad",
+   "moves to control Kurdish oil and borders",
+   "Erbil"
+  ],
+  [
+   "Estonia",
+   "to close all road crossings with Russia",
+   "Narva"
+  ],
+  [
+   "Canary Islands",
+   "eight migrants found dead off El Hierro",
+   "Spain"
+  ],
+  [
+   "Lula",
+   "picks banker Trabuco as finance minister",
+   "Brasilia"
+  ],
+  [
+   "Bangladesh",
+   "garment workers clash with police over wage",
+   "Savar"
+  ],
+  [
+   "US tariffs",
+   "plan draws pushback, including Japan",
+   "Washington"
+  ],
+  [
+   "Uganda",
+   "tests Moderna Ebola vaccine as Congo grows",
+   "Kampala"
+  ],
+  [
+   "Russian sabotage",
+   "up 16% across Europe in a year, study says",
+   "EU"
+  ],
+  [
+   "London",
+   "24-hour Tube strike begins",
+   "London"
+  ],
+  [
+   "Seoul",
+   "repatriates six North Koreans in drifting boat",
+   "Seoul"
+  ],
+  [
+   "Kushner",
+   "says Putin is uninterested in ceasefire",
+   "Washington"
+  ],
+  [
+   "Israel",
+   "threatens new Gaza offensive, displacing 1m",
+   "Jerusalem"
+  ],
+  [
+   "Iran",
+   "denies Kuwait attack after two Italians killed",
+   "Tehran"
+  ],
+  [
+   "Trump",
+   "rejects Netanyahu push for Iran strikes",
+   "Washington"
+  ],
+  [
+   "EU",
+   "dismisses new US duties on overcapacity",
+   "Brussels"
+  ],
+  [
+   "Nizhyn",
+   "Russian attack kills two, hurts four",
+   "Ukraine"
+  ],
+  [
+   "Stavropol",
+   "Ukrainian drones hit fertilizer plant",
+   "Russia"
+  ],
+  [
+   "US storms",
+   "hundreds of thousands still without power",
+   "US East"
+  ]
+ ],
+ "date_line": "Friday 27 November 2026",
+ "datecheck": "Every story above happened, or was first reported, on Fri 27 Nov 2026 (UTC). Left out as other days' news: Jazan refinery hit (Thu 26 Nov) · Kuwait attack (Thu 26 Nov) · US tariffs proposed (Thu 26 Nov) · Gaza strikes killing 10 (Thu 26 Nov) · Cairo tanker fire (Wed 25 Nov).",
+ "kicker_right": "36 DATED STORIES · 8 REGIONS · LATE EDITION",
+ "leads": [
+  {
+   "body": "EU leaders end 12+ hours of talks with no deal on the budget or the €45bn Ukraine loan.",
+   "headline": "EU summit fails on Ukraine €45bn loan",
+   "loc": "BRUSSELS · EU SUMMIT",
+   "n": 1,
+   "scene": "flag",
+   "src": "AP · Reuters",
+   "stat": "€45BN STALLED",
+   "status": "OFFICIAL"
+  },
+  {
+   "body": "US forces disable a second merchant ship trying to breach the Iran blockade.",
+   "headline": "US Navy stops second ship at Iran blockade",
+   "loc": "PERSIAN GULF · BLOCKADE",
+   "n": 2,
+   "scene": "ship",
+   "src": "US military",
+   "stat": "2ND SHIP STOPPED",
+   "status": "REPORTED"
+  },
+  {
+   "body": "Hackers breach the Cloud One service used by the Air Force, sources tell Reuters.",
+   "headline": "Hackers breach US Air Force cloud",
+   "loc": "WASHINGTON · CYBER",
+   "n": 3,
+   "scene": "shield",
+   "src": "Reuters",
+   "stat": "CLOUD ONE HIT",
+   "status": "REPORTED"
+  }
+ ],
+ "legend": "CONFIRMED 2+ outlets · OFFICIAL on the record · REPORTED one outlet · CLAIM one side's account — Times UTC · Scenes drawn in code, not photos · Sources: Reuters, AP, BBC, CNN, Dow Jones, Al Jazeera, NY Times",
+ "mediums": [
+  {
+   "body": "110 downed; strikes hit 27 sites, one killed in Zaporizhzhia.",
+   "headline": "Russia launches 155 drones at Ukraine",
+   "loc": "KYIV · UKRAINE WAR",
+   "n": 4,
+   "scene": "flame",
+   "src": "Kyiv Post",
+   "stat": "155 DRONES",
+   "status": "REPORTED"
+  },
+  {
+   "body": "Trump is said to have softened a joint statement with Rutte.",
+   "headline": "Trump softens joint NATO statement",
+   "loc": "WASHINGTON · NATO",
+   "n": 5,
+   "scene": "flag",
+   "src": "Reuters",
+   "stat": "WORDING SOFTENED",
+   "status": "REPORTED"
+  },
+  {
+   "body": "Turkey ratifies the pact with Pakistan and Saudi Arabia.",
+   "headline": "Erdogan approves Mecca defence pact",
+   "loc": "ANKARA · DEFENCE",
+   "n": 6,
+   "scene": "gavel",
+   "src": "AP",
+   "stat": "PACT RATIFIED",
+   "status": "OFFICIAL"
+  },
+  {
+   "body": "Coalition holds 65 of 130 seats; the Opportunity Party decides.",
+   "headline": "New Zealand parliament deadlocked",
+   "loc": "WELLINGTON · ELECTION",
+   "n": 7,
+   "scene": "flag",
+   "src": "AP",
+   "stat": "65 OF 130",
+   "status": "OFFICIAL"
+  },
+  {
+   "body": "First weekly gain in four weeks after attacks on tankers and Saudi sites.",
+   "headline": "Brent nears $98 on tanker attacks",
+   "loc": "LONDON · ENERGY",
+   "n": 8,
+   "scene": "chart",
+   "src": "Reuters",
+   "stat": "BRENT $97.71",
+   "status": "REPORTED"
+  },
+  {
+   "body": "Death toll rises to seven; 14 still missing in the rubble.",
+   "headline": "Karachi collapse toll rises to 7",
+   "loc": "KARACHI · DISASTER",
+   "n": 9,
+   "scene": "mine",
+   "src": "AP",
+   "stat": "7 DEAD",
+   "status": "REPORTED"
+  },
+  {
+   "body": "S&P 500 +1.6%, Shanghai +3.74% as AI fears ease.",
+   "headline": "Stocks rally as AI fears ease",
+   "loc": "GLOBAL · MARKETS",
+   "n": 10,
+   "scene": "chart",
+   "src": "Reuters",
+   "stat": "SHANGHAI +3.7%",
+   "status": "CONFIRMED"
+  },
+  {
+   "body": "Sánchez makes a final pitch as conservatives lead polls.",
+   "headline": "Spain votes Sunday, right ahead",
+   "loc": "MADRID · ELECTION",
+   "n": 11,
+   "scene": "flag",
+   "src": "AP",
+   "stat": "VOTES SUNDAY",
+   "status": "REPORTED"
+  },
+  {
+   "body": "Berlin approves a record rise in defence spending.",
+   "headline": "Germany approves record defence rise",
+   "loc": "BERLIN · DEFENCE",
+   "n": 12,
+   "scene": "truck",
+   "src": "Reuters",
+   "stat": "RECORD RISE",
+   "status": "OFFICIAL"
+  },
+  {
+   "body": "First call-up of its kind since the Cold War amid Russian threats.",
+   "headline": "UK calls up 100,000 reservists",
+   "loc": "LONDON · DEFENCE",
+   "n": 13,
+   "scene": "shield",
+   "src": "Reuters",
+   "stat": "100,000 CALLED",
+   "status": "REPORTED"
+  }
+ ],
+ "regions": [
+  [
+   "EUROPE",
+   12
+  ],
+  [
+   "MIDDLE EAST",
+   6
+  ],
+  [
+   "N. AMERICA",
+   7
+  ],
+  [
+   "EAST ASIA",
+   3
+  ],
+  [
+   "S. AMERICA",
+   2
+  ],
+  [
+   "AFRICA",
+   2
+  ],
+  [
+   "OCEANIA",
+   1
+  ],
+  [
+   "WORLD",
+   3
+  ]
+ ],
+ "subhead": "EU summit fails on Ukraine loan · US Navy stops second ship at Iran blockade · USAF cloud hacked",
+ "timeline": [
+  [
+   "MORNING",
+   "155 drones"
+  ],
+  [
+   "MIDDAY",
+   "EU summit fails"
+  ],
+  [
+   "AFTERNOON",
+   "USAF hack"
+  ],
+  [
+   "EVENING",
+   "Brent $98"
+  ],
+  [
+   "NIGHT",
+   "NZ deadlocks"
+  ]
+ ]
+}
